@@ -1,0 +1,27 @@
+# Whitelist: only the level design work is published.
+# The Game Animation Sample content (characters, MetaHumans, animations, audio,
+# blueprints) belongs to Epic Games and is NOT redistributed here.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/HaussmannParkour.uproject
+!/Config/
+!/Docs/
+
+!/Content/
+/Content/*
+
+!/Content/Levels/
+/Content/Levels/DefaultLevel.umap
+
+!/Content/HaussmannGen/
+
+!/Content/Input/
+/Content/Input/*
+!/Content/Input/IMC_Sandbox.uasset
+
+# Never publish
+*.env
+*.pem
+*.key
